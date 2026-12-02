@@ -1,0 +1,12 @@
+services:
+  bot-bts-sio:
+    image: python:3.12-slim
+    container_name: bot-bts-sio
+    restart: unless-stopped
+    working_dir: /app
+    volumes:
+      # Folder that holds the bot files, token.txt, webhook.txt and profs.json
+      - /share/YOUR_SHARE/bot-bts-sio:/app
+    command: sh -c "pip install --no-cache-dir -q -r requirements.txt && python -u bot_bts_sio.py"
+    environment:
+      - TZ=Europe/Paris

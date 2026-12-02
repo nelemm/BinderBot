@@ -1,0 +1,7 @@
+{
+  "martin":  [["sisr-b1-res", "sisr-atp"], "sisr-b1-res"],
+  "durand":  [["cyber", "sisr-b1-dev"], null],
+  "smith":   [["anglais"], "anglais"],
+  "bernard": [["maths"], "maths"],
+  "petit":   [["culture-generale"], "culture-generale"]
+}
