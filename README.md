@@ -87,3 +87,7 @@ It checks the sorting on typical cases (every subject, teachers, misleading word
 
 - Images and scanned PDFs have no readable text: they always go through the menu (no OCR, to stay light on a small NAS).
 - The choice menu stops working if the bot restarts before someone picks a channel.
+
+## License
+
+[MIT](LICENSE): you can reuse and modify this code, as long as you keep the license notice.

@@ -87,3 +87,7 @@ Il vérifie le tri sur des cas types (chaque matière, les profs, les mots tromp
 
 - Les images et les PDF scannés n'ont pas de texte lisible : ils passent toujours par le menu (pas d'OCR, pour rester léger sur un petit NAS).
 - Le menu de choix ne marche plus si le bot redémarre avant que quelqu'un ait choisi.
+
+## Licence
+
+[MIT](LICENSE) : tu peux réutiliser et modifier ce code, à condition de garder la mention de licence.
