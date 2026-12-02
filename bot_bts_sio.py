@@ -169,7 +169,7 @@ def calculer_scores(nom_fichier: str, message: str, contenu: str) -> dict:
     # content: share of each subject among the keywords found (a long document does not max out everything)
     hits = compter(contenu or "")
     total = sum(hits.values())
-    if total >= 3:
+    if total >= 2:
         for s, n in hits.items():
             scores[s] += POIDS_CONTENU * n / total
     if SALON_ANGLAIS in scores and est_anglais(f"{message} {contenu}"):
