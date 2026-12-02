@@ -1,0 +1,67 @@
+{
+  "salon_depot": "general",
+  "categorie_cours": "📚 COURS",
+  "salon_anglais": "anglais",
+  "nom_alertes": "Bot BTS SIO",
+  "salons": {
+    "sisr-atp": {
+      "label": "SISR ATP",
+      "keywords": ["atp", "atelier*", "professionnalisation", "glpi", "ticket*", "incident*", "helpdesk", "itil", "inventaire", "ocs", "parc informatique", "cahier des charges", "portefeuille de competences", "situation professionnelle", "gestion de parc"]
+    },
+    "anglais": {
+      "label": "Anglais",
+      "keywords": ["anglais", "english", "eng", "ang", "vocabulary", "grammar", "lv1", "toeic", "irregular verbs", "comprehension ecrite", "comprehension orale", "expression orale"]
+    },
+    "maths": {
+      "label": "Maths",
+      "keywords": ["math", "maths", "mathematique*", "probabilite*", "algebre", "binaire", "hexadecimal*", "booleen*", "boole", "matrice*", "matriciel*", "statistique*", "denombrement", "arithmetique", "modulo", "congruence*", "graphe*", "suites numeriques", "suite numerique", "logique propositionnelle", "table de verite", "karnaugh", "theoreme*", "equation*", "variable aleatoire", "loi binomiale", "numeration", "pgcd", "nombres premiers"]
+    },
+    "culture-generale": {
+      "label": "Culture générale",
+      "keywords": ["culture generale", "cg", "cgen", "cge", "cgc", "francais", "dissertation*", "synthese", "ecriture personnelle", "litterature", "corpus", "argumentation", "argumentati*", "roman*", "poeme*", "poesie", "cejm", "eco", "economie", "economique*", "droit", "juridique*", "management", "contrat*", "marche concurrentiel", "code civil", "code du travail"]
+    },
+    "cyber": {
+      "label": "Cyber",
+      "keywords": ["cyber", "cybersecurite", "securite", "secu", "rgpd", "cnil", "chiffrement", "dechiffrement", "chiffrer", "crypto*", "pentest*", "malware*", "phishing", "hameconnage", "ransomware", "rancongiciel*", "anssi", "ebios", "vulnerabilit*", "authentification", "mot de passe", "mots de passe", "hachage", "hash", "sha", "md5", "certificat*", "pki", "ssl", "tls", "intrusion*", "menace*", "attaque*", "pare feu", "virus", "antivirus", "sauvegarde*", "disponibilite", "integrite", "confidentialite", "dict", "cia", "owasp", "injection sql", "xss"]
+    },
+    "sisr-b1-dev": {
+      "label": "SISR B1 Dév",
+      "keywords": ["dev", "developpement", "programmation", "python", "html", "css", "php", "javascript", "js", "java", "sql", "algo", "algorithme*", "algorithmique", "b1dev", "boucle*", "tant que", "procedure*", "class", "poo", "programmation objet", "orientee objet", "base de donnees", "bdd", "requete*", "select", "mcd", "mld", "merise", "jointure*", "cle primaire", "cle etrangere", "git", "github", "api", "json", "framework", "mvc", "def", "elif", "localhost"]
+    },
+    "sisr-b1-res": {
+      "label": "SISR B1 Réseau",
+      "keywords": ["res", "reseau*", "network*", "cisco", "vlan*", "ip", "ipv4", "ipv6", "adresse ip", "adressage", "subnet*", "sousreseau*", "sous reseau*", "masque*", "cidr", "vlsm", "passerelle", "routage", "routeur*", "router", "switch*", "commutateur*", "commutation", "dhcp", "dns", "osi", "tcp", "udp", "packet", "tracer", "pkt", "b1res", "ethernet", "wifi", "lan", "wan", "nat", "arp", "icmp", "ping", "trame*", "paquet*", "mac", "port", "ports", "protocole*", "topologie*", "cablage", "rj45", "fibre", "active directory", "windows server", "serveur*", "linux", "debian", "ssh", "telnet", "spanning tree", "stp", "ospf", "rip"]
+    }
+  },
+  "extensions": {
+    ".pkt": "sisr-b1-res",
+    ".pka": "sisr-b1-res",
+    ".py": "sisr-b1-dev",
+    ".ipynb": "sisr-b1-dev",
+    ".html": "sisr-b1-dev",
+    ".php": "sisr-b1-dev",
+    ".sql": "sisr-b1-dev",
+    ".js": "sisr-b1-dev",
+    ".java": "sisr-b1-dev",
+    ".c": "sisr-b1-dev",
+    ".cpp": "sisr-b1-dev",
+    ".cs": "sisr-b1-dev",
+    ".css": "sisr-b1-dev",
+    ".looping": "sisr-b1-dev"
+  },
+  "mots_demande": ["aurait", "auriez", "avez", "besoin", "cherche", "dispo", "disponible", "envoie", "envoyer", "envoyez", "ou", "partage", "partager", "quelqu", "qui", "renvoie", "trouve", "vous"],
+  "mots_ignores": ["cours", "fichier", "fichiers", "doc", "document", "svp", "stp", "merci", "de", "a", "en", "pdf", "moi", "je"],
+  "messages": {
+    "envoye_par": "📎 Envoyé par {auteur} depuis #{depot}",
+    "fichiers_ranges": "Fichiers rangés :",
+    "non_reconnu": "Je n'ai pas reconnu la matière de {noms}. Choisis le salon :",
+    "menu": "Dans quel salon ranger ce fichier ?",
+    "auteur_seul": "Seul l'auteur du fichier peut choisir.",
+    "deja_range": "Déjà rangé :",
+    "lien_fichier": "`{nom}` dans #{salon} → {url}",
+    "fichiers_seulement": "{auteur} ce salon est réservé aux fichiers de cours 📎 – discute dans #{depot}.",
+    "sujet_salon": "📎 Fichiers de cours uniquement – les messages sans fichier sont supprimés",
+    "alerte_non_trie": "❓ **Fichier non trié** sur **{serveur}**\nFichier(s) : {noms}\nEnvoyé par : {auteur}\nMessage : {lien}",
+    "alerte_bug": "🐞 **Bug** dans `{ou}` :\n```{trace}```"
+  }
+}
